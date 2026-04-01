@@ -1,0 +1,1 @@
+uma tabela maior (20 elementos) e permite que você escolha uma linha inteira para somar ou um coluna inteiro para subtrair os valores de cima para baixo

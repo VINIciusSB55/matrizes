@@ -1,0 +1,1 @@
+Esse código pede números para preencher uma tabela e soma os valores da diagonal da tabela e da o resultado

@@ -1,0 +1,1 @@
+Ele lê duas tabelas diferentes e cria uma terceira. O cálculo é feito por correspondência: o primeiro item da tabela A soma com o primeiro da tabela B, e assim por diante, gerando um novo mapa de resultados.

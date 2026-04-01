@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+function calculadoraDiagonal(matriz) {
+    let soma = 0;
+    for (let i = 0; i < matriz.length; i++) {
+        soma += matriz[i][i];
+    }
+    return soma;
+}
+
+let matriz1 = [[], [], []];
+for (let i = 0; i < 3; i++) {
+    for (let j = 0; j < 3; j++) {
+        let valorValido = false;
+        while (!valorValido) {
+            let input = prompt(`Ex 1 - Digite o valor para [${i}][${j}]:`);
+            let numero = parseFloat(input);
+            if (!isNaN(numero) && input.trim() !== "") {
+                matriz1[i][j] = numero;
+                valorValido = true;
+            } else {
+                alert("Por favor, insira um número.");
+            }
+        }
+    }
+}
+alert("Resultado Ex 1: A soma da diagonal é " + calculadoraDiagonal(matriz1));
+
+    </script>
+</body>
+</html>l

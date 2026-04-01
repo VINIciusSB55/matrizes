@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+const LINHAS2 = 4;
+const COLUNAS2 = 5;
+let matriz2 = [];
+
+for (let i = 0; i < LINHAS2; i++) {
+    matriz2[i] = [];
+    for (let j = 0; j < COLUNAS2; j++) {
+        let input = prompt(`Ex 2 - Digite o valor para [Linha ${i}][Coluna ${j}]:`);
+        matriz2[i][j] = parseFloat(input) || 0;
+    }
+}
+
+let linhaAlvo = parseInt(prompt(`Ex 2 - Informe a LINHA para somar (0 a ${LINHAS2 - 1}):`));
+if (linhaAlvo >= 0 && linhaAlvo < LINHAS2) {
+    let somaL = matriz2[linhaAlvo].reduce((a, b) => a + b, 0);
+    alert(`A soma da linha ${linhaAlvo} é: ${somaL}`);
+}
+
+let colunaAlvo = parseInt(prompt(`Ex 2 - Informe a COLUNA para subtrair (0 a ${COLUNAS2 - 1}):`));
+if (colunaAlvo >= 0 && colunaAlvo < COLUNAS2) {
+    let sub = matriz2[0][colunaAlvo];
+    for (let i = 1; i < LINHAS2; i++) sub -= matriz2[i][colunaAlvo];
+    alert(`A subtração da coluna ${colunaAlvo} é: ${sub}`);
+}
+
+    </script>
+</body>
+</html>l

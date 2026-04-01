@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+const L3 = 5;
+const C3 = 2;
+
+function lerM(nome) {
+    let m = [];
+    for (let i = 0; i < L3; i++) {
+        m[i] = [];
+        for (let j = 0; j < C3; j++) {
+            m[i][j] = parseFloat(prompt(`Ex 3 - Matriz ${nome} [${i}][${j}]:`)) || 0;
+        }
+    }
+    return m;
+}
+
+let m3A = lerM("A");
+let m3B = lerM("B");
+let m3Soma = [];
+let txt = "Matriz Resultante:\n";
+
+for (let i = 0; i < L3; i++) {
+    m3Soma[i] = [];
+    for (let j = 0; j < C3; j++) {
+        m3Soma[i][j] = m3A[i][j] + m3B[i][j];
+    }
+    txt += `[ ${m3Soma[i].join(" | ")} ]\n`;
+}
+alert(txt);
+    </script>
+</body>
+</html>l
